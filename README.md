@@ -1,4 +1,4 @@
-## Malignant Lung Nodule Detection
+## Malignant Lung Nodule Detection using custom AI
 Developed a PyTorch-based deep learning model to classify lung nodules as benign or malignant from 3D CT scans using the LUNA16 dataset, including preprocessing, training, and evaluation.
 
 Example of model loss:
